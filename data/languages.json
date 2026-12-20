@@ -4070,7 +4070,7 @@
     "code_context": "固定Windows提交README“快速开始”代码块的完整六行连续原文，保留四空格缩进。示例导入中文库、定义平方函数并使用线程池与列表推导；需配套ChinesePython解释器及库。执行结果待核实。",
     "implementation": "官方NOTICE声明在CPython词法／语法层加入中文关键字，并新增中文内置名、异常名、方法名和显示层。公开Windows发行树中的Lib/操作系统.py通过中英文名字表及globals().update建立API转发；Lib/zh_traceback.py读取CHINESEPYTHON_ERRORS，查译文表生成中文或双语显示。include/patchlevel.h标注3.14.7。核心Parser／Grammar改动、生成器源文件、开发仓公开位置、构建重现及二进制与源码对应性待核实。",
     "status": "官方发行记录、固定中文程序、标准库和报错层源码可读。两平台仓库均为公开且未归档的发行树。当前主分支原创部分采用自定义源码可见许可，CPython派生部分按PSF许可记录；历史MIT材料按对应提交保存。独立运行验证待核实。",
-    "version": "Windows最新所读Release为v0.1.1，发布于2026-10-07T08:29:00Z；Linux为linux-v0.1.1，发布于2026-10-09T13:43:11Z。Linux发行说明列Ubuntu 24.04构建与glibc≥2.39要求，资产接口当日返回空数组。Windows v0.1.1标签指向2026-10-06提交2ba64af3fe1b7f9b56906614834847e617c83877，其提交说明为发行0.1.0；资产、标签和构建快照的精确对应待核实。",
+    "version": "Windows x64 v0.1.2 发布于 2026-11-05T11:53:39Z。固定 Windows 发行树含 时区.py 等标准库包装文件；对应发行附件及独立运行待核实。为区分历史记录：Windows前一条已核验记录为v0.1.1，发布于2026-10-07T08:29:00Z；Linux为linux-v0.1.1，发布于2026-10-09T13:43:11Z。Linux发行说明列Ubuntu 24.04构建与glibc≥2.39要求，资产接口当日返回空数组。Windows v0.1.1标签指向2026-10-06提交2ba64af3fe1b7f9b56906614834847e617c83877，其提交说明为发行0.1.0；资产、标签和构建快照的精确对应待核实。",
     "relations": "Windows ChinesePython与LinuxChinesePython按官方同源声明合并为一个语言项目。当前两平台zh_buildinfo_data.py记录的身份哈希及开发仓HEAD各异，平台版本分别保留。作者仓库简介将2002年同名历史项目与2026年第二次实现并列介绍；本条按YoloLogic的2026年项目身份记录，中蟒lang-013保持原SourceForge身份。两者代码继承关系待核实。Chinese++和ChineseTypeScript分别按各自工具链记录。",
     "references": [
       {
@@ -4152,9 +4152,17 @@
       {
         "title": "项目对2002年同名项目的说明",
         "url": "https://api.github.com/repos/YoloLogic/ChinesePython"
+      },
+      {
+        "title": "Windows x64 Release v0.1.2",
+        "url": "https://github.com/YoloLogic/ChinesePython/releases/tag/v0.1.2"
+      },
+      {
+        "title": "固定 Windows 发行树",
+        "url": "https://github.com/YoloLogic/ChinesePython/tree/8934688b1d736f48a7fda34b862e5a5049522809"
       }
     ],
-    "verification_notes": "2026-10-10只读核验。Windows固定main提交ad29d1cddae32e8d7a550ba022471dfead835d9c（2026-10-09T12:52:28Z），递归树4582项；Linux固定main提交bafe42513e12eff00dbee02d57ebbffb5dcf58aa（提交者时间2026-10-10T08:32:46Z），递归树2164项；两树truncated=false。核心解析器证据来自官方修改披露，公开代码核验覆盖库与报错层。Windows构建身份为73da4c3e…，Linux为86569b93…；Linux README仍写前一身份，最新提交另记Lib同步待完成。当前Windows README尾段保留MIT字样，主分支LICENSE／NOTICE／LICENSE-SCOPE及10月9日提交记录说明许可已切换；历史v0.1.1标签仍有LICENSE-MIT。各版本许可及资产以其随附材料继续核对。官网本轮web请求返回不可访问，作者身份沿用第四轮已核验链。作者测试数字、兼容性、性能和发行附件内容待独立核实。",
+    "verification_notes": "2026-10-10只读核验。Windows固定main提交ad29d1cddae32e8d7a550ba022471dfead835d9c（2026-10-09T12:52:28Z），递归树4582项；Linux固定main提交bafe42513e12eff00dbee02d57ebbffb5dcf58aa（提交者时间2026-10-10T08:32:46Z），递归树2164项；两树truncated=false。核心解析器证据来自官方修改披露，公开代码核验覆盖库与报错层。Windows构建身份为73da4c3e…，Linux为86569b93…；Linux README仍写前一身份，最新提交另记Lib同步待完成。当前Windows README尾段保留MIT字样，主分支LICENSE／NOTICE／LICENSE-SCOPE及10月9日提交记录说明许可已切换；历史v0.1.1标签仍有LICENSE-MIT。各版本许可及资产以其随附材料继续核对。官网本轮web请求返回不可访问，作者身份沿用第四轮已核验链。作者测试数字、兼容性、性能和发行附件内容待独立核实。 2026-12-20 核对 Windows x64 v0.1.2 发行接口及固定 Windows 树。",
     "code_source_detail": {
       "repository": "YoloLogic/ChinesePython",
       "branch": "main",
@@ -4164,7 +4172,7 @@
       "blob_sha": "e1eba9838f66ab425d3d0ce914763b3e221c2cc8",
       "verification": "GitHub接口按固定commit读取，完整代码块连续六行原文"
     },
-    "verified_at": "2026-10-10",
+    "verified_at": "2026-12-20",
     "repository_created_at": "2026-09-28T20:13:00Z",
     "repository_pushed_at": "2026-10-09T12:54:21Z"
   },
@@ -10583,6 +10591,88 @@
       {
         "title": "作者公布的官网入口，当前内容待核实",
         "url": "https://www.800.ink/"
+      }
+    ]
+  },
+  {
+    "id": "lang-115",
+    "name": "小习编译器（tinycc_zh）",
+    "aliases": [
+      "小习编译器Bate",
+      "tinycc_zh"
+    ],
+    "category": "C 方言／TinyCC 中文关键字扩展",
+    "author": "swizl 仓库；固定提交署名小李摧花。",
+    "first_publication": "公开快照日期：2017-08-04。首次公开日期待核实。",
+    "description": "小习编译器在 TinyCC 上添加中文关键字解析。仓库示例使用“整”“如”“另”“返回”实现递归斐波那契函数。",
+    "implementation": "固定快照的 tcctok.h 声明中文词法标记，包括“返回”和“包含”。自举为作者自述。",
+    "version": "固定快照的 VERSION 为 0.9.27。小习独立发行版本、自举与独立运行待核实。",
+    "status": "固定源码与中文原例可读；独立运行待核实。",
+    "code": "整 斐波那契(整 甲)\n{\n    如 (甲 <= 2)\n        返回 1;\n    另\n        返回 斐波那契(甲 - 1) + 斐波那契(甲 - 2);\n}",
+    "code_source": "https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/examples/_ex3.c#L3-L9",
+    "code_context": "固定仓库示例节录；本轮未执行。",
+    "features": [
+      "中文关键字",
+      "固定仓库原例"
+    ],
+    "relations": "C 方言",
+    "verification_notes": "2026-12-20 静态核验。",
+    "verified_at": "2026-12-20",
+    "references": [
+      {
+        "title": "中文语法原例",
+        "url": "https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/examples/_ex3.c#L3-L9"
+      },
+      {
+        "title": "README",
+        "url": "https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/README"
+      },
+      {
+        "title": "tcctok.h",
+        "url": "https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/tcctok.h"
+      },
+      {
+        "title": "VERSION",
+        "url": "https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/VERSION"
+      }
+    ]
+  },
+  {
+    "id": "lang-116",
+    "name": "汉化 CoffeeScript（nobodxbodon）",
+    "aliases": [
+      "汉化CoffeeScript",
+      "nobodxbodon/coffeescript"
+    ],
+    "category": "CoffeeScript 方言／中文关键字扩展",
+    "author": "nobodxbodon 仓库；固定提交署名 fromwheretowhere。包元数据保留上游作者 Jeremy Ashkenas。",
+    "first_publication": "公开快照日期：2015-03-29。首次公开日期待核实。",
+    "description": "这个 CoffeeScript 分支在词法层接受“每个”“在”“等于”等中文写法。固定测试示例含数组推导和比较。",
+    "implementation": "src/lexer.coffee 保存中文关键字与既有标记之间的映射，测试覆盖数组、对象和范围推导。",
+    "version": "固定快照 package.json 的包名为 coffee-script，版本为 1.9.1，许可字段为 MIT。汉化分支的独立发行、署名对应及独立运行待核实。",
+    "status": "固定词法源码与中文测试可读；独立运行待核实。",
+    "code": "test \"Basic array comprehensions.\", ->\n\n  nums    = (n * n 每个 n 在 [1, 2, 3] when n & 1)\n  results = (n * 2 每个 n 在 nums)\n\n  ok results.join(',') 等于 '2,18'",
+    "code_source": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/test/comprehensions_zh_CN.coffee#L12-L17",
+    "code_context": "固定仓库示例节录；本轮未执行。",
+    "features": [
+      "中文关键字",
+      "固定仓库原例"
+    ],
+    "relations": "CoffeeScript 方言",
+    "verification_notes": "2026-12-20 静态核验。",
+    "verified_at": "2026-12-20",
+    "references": [
+      {
+        "title": "中文语法原例",
+        "url": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/test/comprehensions_zh_CN.coffee#L12-L17"
+      },
+      {
+        "title": "src/lexer.coffee#L754-L780",
+        "url": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/src/lexer.coffee#L754-L780"
+      },
+      {
+        "title": "package.json#L2-L12",
+        "url": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/package.json#L2-L12"
       }
     ]
   }

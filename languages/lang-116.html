@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>汉化 CoffeeScript（nobodxbodon）｜中文编程语言百科</title><link rel="stylesheet" href="../style.css"></head><body><header><h1>汉化 CoffeeScript（nobodxbodon）</h1></header><main><p><a href="../">返回语言目录</a></p>
+<h2>分类与来源</h2><p>CoffeeScript 方言／中文关键字扩展。nobodxbodon 仓库；固定提交署名 fromwheretowhere。包元数据保留上游作者 Jeremy Ashkenas。公开快照日期：2015-03-29。首次公开日期待核实。</p>
+<h2>实现</h2><p>这个 CoffeeScript 分支在词法层接受“每个”“在”“等于”等中文写法。固定测试示例含数组推导和比较。src/lexer.coffee 保存中文关键字与既有标记之间的映射，测试覆盖数组、对象和范围推导。</p>
+<h2>中文语法示例</h2><pre><code>test "Basic array comprehensions.", -&gt;
+
+  nums    = (n * n 每个 n 在 [1, 2, 3] when n &amp; 1)
+  results = (n * 2 每个 n 在 nums)
+
+  ok results.join(',') 等于 '2,18'</code></pre><p>固定仓库示例节录；本轮未执行。</p>
+<h2>版本与核验</h2><p>固定快照 package.json 的包名为 coffee-script，版本为 1.9.1，许可字段为 MIT。汉化分支的独立发行、署名对应及独立运行待核实。2026-12-20 静态核验。</p>
+<h2>参考资料</h2><ul><li><a href="https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/test/comprehensions_zh_CN.coffee#L12-L17">中文语法原例</a></li><li><a href="https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/src/lexer.coffee#L754-L780">src/lexer.coffee#L754-L780</a></li><li><a href="https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/package.json#L2-L12">package.json#L2-L12</a></li></ul></main><footer>站点由<a href="https://yuyan-lang.org/">豫言编程语言</a>提供</footer></body></html>

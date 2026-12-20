@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小习编译器（tinycc_zh）｜中文编程语言百科</title><link rel="stylesheet" href="../style.css"></head><body><header><h1>小习编译器（tinycc_zh）</h1></header><main><p><a href="../">返回语言目录</a></p>
+<h2>分类与来源</h2><p>C 方言／TinyCC 中文关键字扩展。swizl 仓库；固定提交署名小李摧花。公开快照日期：2017-08-04。首次公开日期待核实。</p>
+<h2>实现</h2><p>小习编译器在 TinyCC 上添加中文关键字解析。仓库示例使用“整”“如”“另”“返回”实现递归斐波那契函数。固定快照的 tcctok.h 声明中文词法标记，包括“返回”和“包含”。自举为作者自述。</p>
+<h2>中文语法示例</h2><pre><code>整 斐波那契(整 甲)
+{
+    如 (甲 &lt;= 2)
+        返回 1;
+    另
+        返回 斐波那契(甲 - 1) + 斐波那契(甲 - 2);
+}</code></pre><p>固定仓库示例节录；本轮未执行。</p>
+<h2>版本与核验</h2><p>固定快照的 VERSION 为 0.9.27。小习独立发行版本、自举与独立运行待核实。2026-12-20 静态核验。</p>
+<h2>参考资料</h2><ul><li><a href="https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/examples/_ex3.c#L3-L9">中文语法原例</a></li><li><a href="https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/README">README</a></li><li><a href="https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/tcctok.h">tcctok.h</a></li><li><a href="https://github.com/swizl/tinycc_zh/blob/a238e7afcb8514cda9d3bbbccd742838dc7dc865/VERSION">VERSION</a></li></ul></main><footer>站点由<a href="https://yuyan-lang.org/">豫言编程语言</a>提供</footer></body></html>
