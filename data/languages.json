@@ -10651,8 +10651,8 @@
     "implementation": "src/lexer.coffee 保存中文关键字与既有标记之间的映射，测试覆盖数组、对象和范围推导。",
     "version": "固定快照 package.json 的包名为 coffee-script，版本为 1.9.1，许可字段为 MIT。汉化分支的独立发行、署名对应及独立运行待核实。",
     "status": "固定词法源码与中文测试可读；独立运行待核实。",
-    "code": "\ntest \"Basic array comprehensions.\", ->\n\n  nums    = (n * n 每个 n 在 [1, 2, 3] when n & 1)\n  results = (n * 2 每个 n 在 nums)\n",
-    "code_source": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/test/comprehensions_zh_CN.coffee#L11-L16",
+    "code": "test \"Basic array comprehensions.\", ->\n\n  nums    = (n * n 每个 n 在 [1, 2, 3] when n & 1)\n  results = (n * 2 每个 n 在 nums)\n\n  ok results.join(',') 等于 '2,18'",
+    "code_source": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/test/comprehensions_zh_CN.coffee#L12-L17",
     "code_context": "固定仓库示例节录；本轮未执行。",
     "features": [
       "中文关键字",
@@ -10664,7 +10664,7 @@
     "references": [
       {
         "title": "中文语法原例",
-        "url": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/test/comprehensions_zh_CN.coffee#L11-L16"
+        "url": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/test/comprehensions_zh_CN.coffee#L12-L17"
       },
       {
         "title": "src/lexer.coffee#L754-L780",
