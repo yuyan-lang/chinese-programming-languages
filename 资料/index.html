@@ -3,7 +3,7 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>资料与待核实记录 · 中文编程语言百科</title><link rel="stylesheet" href="../style.css"></head>
 <body><header><h1>资料与待核实记录</h1><p>中文编程语言与内核的调查资料</p></header>
 <main><nav><a href="../index.html">语言目录</a> · <a href="../内核/index.html">内核目录</a> · <a href="index.html">资料与待核实记录</a></nav>
-<p>这里保存14个已调查议题及1项独立资料的证据与明确待核实部分。资料组用于展示候选、分类结果和项目关系；正式目录为116项语言、26项内核。</p>
+<p>这里保存14个已调查议题及1项独立资料的证据与明确待核实部分。资料组用于展示候选、分类结果和项目关系；正式目录为118项语言、27项内核。</p>
 <p>整理日期：2026-10-30。已知事实、作者自述、设计方案与未知字段分别记录。议题按已记录的调查结论处理，取得新证据后可以补充页面并重开。</p>
 <ul>
 <li><a href="issue-3.html">#3 首轮19组仓库线索的公开证据与分类</a><p>原19组逐项保存：15项已有正式条目，CN_Interpreter与Sneko按固定阶段完成范围分类，PYCH和衍真明确标为待核。原作者声明、搜索缓存和静态源证据分别记录；本资料整理维持候选执行0次及原有正式计数。</p></li>
@@ -34,7 +34,8 @@
 <section id="wiki-daily-2026-12-20"><h2>Wiki 普查：汉化语言与积累资料</h2>
 <p>核验日期：2026-12-20。沿<a href="https://github.com/program-in-chinese/overview/wiki/汉化语言列表">汉化语言列表</a>追读原仓，新增<a href="../languages/lang-115.html">小习编译器</a>及<a href="../languages/lang-116.html">汉化 CoffeeScript</a>；另核对 <a href="../languages/lang-047.html">ChinesePython</a> 的 Windows x64 v0.1.2 发行。</p>
 <ul><li><strong>言律：</strong>该<a href="https://github.com/skywalk163/yanlv/blob/e8ee56a544b97a40a28f38ce8911d0c2595de50a/examples/hello.yan">原仓示例</a>用“定 年龄 是 25”和“输出 年龄”展示定义及输出，固定树包含词法实现。版本对应、许可证与独立运行待核实。</li>
-<li><strong>言知：</strong><a href="https://github.com/skywalk163/yanzhi/blob/60a7dc196d0ca27173fa027411aa24d2ed31aebe/project-plan.md">作者规划</a>说明融合知行实现与言·计设计；<a href="https://github.com/skywalk163/yanzhi/blob/60a7dc196d0ca27173fa027411aa24d2ed31aebe/src/yanzhi/runtime/vm.py">固定 Python 源码</a>实现栈式字节码虚拟机。继承提交、连续中文用户程序、发行及独立运行待核实。</li>
+<li><strong>言知：</strong><a href="https://github.com/skywalk163/yanzhi/blob/60a7dc196d0ca27173fa027411aa24d2ed31aebe/project-plan.md">作者规划</a>说明融合知行实现与言·计设计；<a href="https://github.com/skywalk163/yanzhi/blob/60a7dc196d0ca27173fa027411aa24d2ed31aebe/src/yanzhi/runtime/vm.py">固定 Python 源码</a>实现栈式字节码虚拟机。<a href="https://github.com/skywalk163/yanzhi/blob/60a7dc196d0ca27173fa027411aa24d2ed31aebe/examples/fibonacci.yan#L4-L22">固定中文原例</a>展示递归、循环与输出。继承提交、发行及独立运行待核实。</li>
 <li><strong>孔Caml：</strong><a href="https://github.com/wass80/CoCaml/blob/738f6fb1beaa3c522d428131854ef5553b080214/demo/demo.ml">固定原例</a>包含汉文定义、条件和递归；<a href="https://github.com/wass80/CoCaml/blob/738f6fb1beaa3c522d428131854ef5553b080214/README.md">作者说明</a>给出使用 OCaml 编译器预处理的流程。许可材料、独立发布与运行待核实。</li></ul>
 <p>范围与断点：从 GitHub Wiki 目录核对 TinyCC、CoffeeScript 和 Chinese.jl 原仓，覆盖 2015、2017 年固定源码；Chinese.jl 原件暂未取得。OSDev Projects 本轮复查目录入口，下一轮沿项目链接与 2019 年中文编程专栏展开。失效项目页、未索引项目和站外发布可能遗漏。</p></section>
+<section id="wiki-2026-12-21"><h2>Wiki 普查：中文方言、剧本与内核</h2><p>2026-12-21 追查 <a href="https://github.com/program-in-chinese/overview/wiki/2019-年《中文编程》知乎专栏目录">2019 年专栏目录</a>与 TextOS 参考链接，收录 <a href="../languages/lang-117.html">LingaScript</a>、<a href="../languages/lang-118.html">Liber</a>、<a href="https://中文编程语言.yuyan-lang.org/内核/lyos.html">Lyos</a>。固定源码静态可读，独立运行待核实。校正言知原例、ChineseJava 项目阶段及 Klang 原仓链接。</p><p>范围与断点：Wiki 中的 LingaScript、Librian 以及 TextOS 的 Lyos；<a href="https://github.com/program-in-chinese/stone/commit/32c79b43433996310798251869272f6772418afc">Stone 教材汉化练习</a>的固定提交保存 Java 分析器改动，示例将循环写作“每当 i &lt; 10”，同一示例保留英文 if/else。发布版本、关键字覆盖与独立执行待核实。下一批为 buddy hello Python 3.8、TextOS 的 LunaixOS／Onix 引用和 OSDev 项目目录。站外转帖、失效入口及未索引项目可能遗漏。</p></section>
 </main><footer>站点由<a href="https://yuyan-lang.org/">豫言编程语言</a>提供</footer></body></html>

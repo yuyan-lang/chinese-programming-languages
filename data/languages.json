@@ -10675,5 +10675,91 @@
         "url": "https://github.com/nobodxbodon/coffeescript/blob/e3b4b1a74efaf3b199eb18d63373cc876e9e66ac/package.json#L2-L12"
       }
     ]
+  },
+  {
+    "name": "LingaScript",
+    "aliases": [
+      "lingascript-cn",
+      "lingascript-tw"
+    ],
+    "category": "TypeScript 中文方言",
+    "author": "Fred Lin（gasolin）。",
+    "first_publication": "已核验 v0.3.0（变更日志记为 2019-02-23）；首次公开日期待核实。",
+    "description": "LingaScript 为 TypeScript 提供简体与繁体中文关键字，两套拼写属于同一个项目。",
+    "implementation": "固定源码含简繁关键字表以及扫描器、绑定器和类型检查器的补丁；社区教程附带 TypeScript 原例及 JavaScript 输出。",
+    "version": "v0.3.0；包元数据采用 Apache-2.0。上游精确版本、npm 发行物对应与独立运行待核实。",
+    "code": "类别 学生 {\n  全名: 文字;\n  构造(公开 姓: 文字, 公开 名: 文字) {\n    本体.全名 = 姓 + 名;\n  }\n}",
+    "code_source": "https://github.com/program-in-chinese/LingaScript_cn_in_5_min/blob/fb4d8542015d9a97bbc502b53407b20005504653/问好.ts#L1-L19",
+    "relations": "周蟒是同一作者的另一个项目；CTS 和 ChineseTypeScript 分别记录。",
+    "references": [
+      {
+        "title": "作者发行",
+        "url": "https://github.com/gasolin/lingascript/releases/tag/v0.3.0"
+      },
+      {
+        "title": "简体表",
+        "url": "https://github.com/gasolin/lingascript/blob/9101ca24f0804a3743cc6138dd6e40d507b8f8d6/src/cn/language.ts"
+      },
+      {
+        "title": "繁体包",
+        "url": "https://github.com/gasolin/lingascript/blob/9101ca24f0804a3743cc6138dd6e40d507b8f8d6/src/tw/package.json"
+      },
+      {
+        "title": "补丁脚本",
+        "url": "https://github.com/gasolin/lingascript/blob/9101ca24f0804a3743cc6138dd6e40d507b8f8d6/scripts/patch.sh"
+      },
+      {
+        "title": "社区教程原例",
+        "url": "https://github.com/program-in-chinese/LingaScript_cn_in_5_min/blob/fb4d8542015d9a97bbc502b53407b20005504653/问好.ts#L1-L19"
+      }
+    ],
+    "id": "lang-117",
+    "status": "固定源码与中文示例可读；独立运行待核实。",
+    "features": [
+      "中文语法",
+      "固定原例"
+    ],
+    "code_context": "社区教程的连续类声明节录。",
+    "verified_at": "2026-12-21",
+    "verification_notes": "2026-12-21 静态核验，未执行候选。"
+  },
+  {
+    "name": "Liber（Librian 剧本语言）",
+    "aliases": [
+      "Liber",
+      "Librian 剧本格式"
+    ],
+    "category": "视觉小说剧本 DSL",
+    "author": "固定包元数据署名 RimoChan。",
+    "first_publication": "本轮核验固定源码；首发日期待核实。",
+    "description": "Liber 是 Librian 视觉小说引擎采用的剧本语言，支持场景命令和中文角色对白。",
+    "implementation": "Python 解析器公开接口为“加載”／load，将文本或文件解析为动作和对白记录。",
+    "version": "固定 setup.py 标记 1.0.2，要求 Python 3.6 或以上；发行物对应和独立运行待核实。",
+    "code": "> BG 中庭\n潘大爺 「你好啊！」",
+    "code_source": "https://github.com/librian-center/liber-language/blob/2cefe1faf93dbc6b37b1599beffaa039267a3561/readme.md",
+    "relations": "Librian 为引擎，Liber 为剧本 DSL；目录计为一个语言。",
+    "references": [
+      {
+        "title": "解析器接口与原例",
+        "url": "https://github.com/librian-center/liber-language/blob/2cefe1faf93dbc6b37b1599beffaa039267a3561/readme.md"
+      },
+      {
+        "title": "版本与署名",
+        "url": "https://github.com/librian-center/liber-language/blob/2cefe1faf93dbc6b37b1599beffaa039267a3561/setup.py"
+      },
+      {
+        "title": "Librian 引擎",
+        "url": "https://github.com/RimoChan/Librian"
+      }
+    ],
+    "id": "lang-118",
+    "status": "固定源码与中文示例可读；独立运行待核实。",
+    "features": [
+      "中文语法",
+      "固定原例"
+    ],
+    "code_context": "解析器文档的连续两行原例。",
+    "verified_at": "2026-12-21",
+    "verification_notes": "2026-12-21 静态核验，未执行候选。"
   }
 ]

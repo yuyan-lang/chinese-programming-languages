@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LingaScript｜中文编程语言百科</title><link rel="stylesheet" href="../style.css"></head><body><header><h1>LingaScript</h1></header><main><p><a href="../">返回语言目录</a></p>
+<h2>分类与实现</h2><p>TypeScript 中文方言。LingaScript 为 TypeScript 提供简体与繁体中文关键字，两套拼写属于同一个项目。固定源码含简繁关键字表以及扫描器、绑定器和类型检查器的补丁；社区教程附带 TypeScript 原例及 JavaScript 输出。</p>
+<h2>作者与版本</h2><p>Fred Lin（gasolin）。已核验 v0.3.0（变更日志记为 2019-02-23）；首次公开日期待核实。v0.3.0；包元数据采用 Apache-2.0。上游精确版本、npm 发行物对应与独立运行待核实。</p>
+<h2>中文原例</h2><pre><code>类别 学生 {
+  全名: 文字;
+  构造(公开 姓: 文字, 公开 名: 文字) {
+    本体.全名 = 姓 + 名;
+  }
+}</code></pre><p>社区教程的连续类声明节录。</p>
+<h2>项目关系与核验</h2><p>周蟒是同一作者的另一个项目；CTS 和 ChineseTypeScript 分别记录。2026-12-21 静态核验，未执行候选。</p>
+<h2>来源</h2><ul><li><a href="https://github.com/gasolin/lingascript/releases/tag/v0.3.0">作者发行</a></li><li><a href="https://github.com/gasolin/lingascript/blob/9101ca24f0804a3743cc6138dd6e40d507b8f8d6/src/cn/language.ts">简体表</a></li><li><a href="https://github.com/gasolin/lingascript/blob/9101ca24f0804a3743cc6138dd6e40d507b8f8d6/src/tw/package.json">繁体包</a></li><li><a href="https://github.com/gasolin/lingascript/blob/9101ca24f0804a3743cc6138dd6e40d507b8f8d6/scripts/patch.sh">补丁脚本</a></li><li><a href="https://github.com/program-in-chinese/LingaScript_cn_in_5_min/blob/fb4d8542015d9a97bbc502b53407b20005504653/问好.ts#L1-L19">社区教程原例</a></li></ul>
+</main><footer>站点由<a href="https://yuyan-lang.org/">豫言编程语言</a>提供</footer></body></html>
