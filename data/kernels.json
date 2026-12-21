@@ -12991,5 +12991,172 @@
         "kind": "固定哈希发行物的静态调用摘录"
       }
     ]
+  },
+  {
+    "id": "lyos",
+    "name": "Lyos",
+    "aliases": [
+      "Lyos"
+    ],
+    "checked_at": "2026-12-21",
+    "selection_status": "已收录",
+    "short_description": "Lyos 是 Jin Xue（Jimx-）发布的实验微内核系统。固定 C 源码包含内核初始化、每 CPU 调度队列和消息 IPC；内存管理、进程、调度及 VFS 服务分别构建。",
+    "author": {
+      "people": [
+        {
+          "name": "Jin Xue",
+          "handle": "Jimx-",
+          "github_url": "https://github.com/Jimx-"
+        }
+      ],
+      "china_basis": {
+        "text": "作者账户公开资料列出 China 和 CUHK CSE，作为项目中国关联的公开证据。",
+        "source_ids": [
+          "ly1"
+        ]
+      }
+    },
+    "kernel_positioning": {
+      "text": "Lyos 是 Jin Xue（Jimx-）发布的实验微内核系统。固定 C 源码包含内核初始化、每 CPU 调度队列和消息 IPC；内存管理、进程、调度及 VFS 服务分别构建。",
+      "evidence_level": "固定源码可见",
+      "source_ids": [
+        "ly3",
+        "ly4",
+        "ly5",
+        "ly6"
+      ]
+    },
+    "dates": {
+      "snapshot": {
+        "date": "2026-09-17",
+        "meaning": "固定源码提交日期"
+      }
+    },
+    "architectures": [
+      {
+        "text": "固定 README 列出 x86-64、i686 和 RISC-V 64 的构建配置。",
+        "source_ids": [
+          "ly2"
+        ]
+      }
+    ],
+    "implementation_languages": [
+      {
+        "text": "内核主要使用 C。",
+        "source_ids": [
+          "ly3"
+        ]
+      }
+    ],
+    "capabilities": {
+      "boot": [
+        {
+          "text": "内核入口初始化系统。",
+          "source_ids": [
+            "ly3"
+          ]
+        }
+      ],
+      "scheduling": [
+        {
+          "text": "每 CPU 调度队列。",
+          "source_ids": [
+            "ly4"
+          ]
+        }
+      ],
+      "ipc": [
+        {
+          "text": "消息传递。",
+          "source_ids": [
+            "ly5"
+          ]
+        }
+      ],
+      "userspace": [
+        {
+          "text": "独立内存、进程、调度与 VFS 服务。",
+          "source_ids": [
+            "ly6"
+          ]
+        }
+      ]
+    },
+    "project_relationships": [
+      {
+        "text": "TextOS 引用 Lyos；代码继承待核实。",
+        "source_ids": [
+          "ly8"
+        ]
+      }
+    ],
+    "status": {
+      "source_snapshot": {
+        "commit": "88504b6e07fe79e957bbfde26e541420ca9e3b5b"
+      },
+      "runtime_verification": {
+        "status": "待核实",
+        "scope": "固定快照日期为 2026-09-17。源码许可标头为 GPL-3.0-or-later；项目文档提供夜间镜像入口，独立启动待核实。"
+      }
+    },
+    "links": {
+      "source": "https://github.com/Jimx-/lyos",
+      "author_profile": "https://github.com/Jimx-"
+    },
+    "pending_verification": [
+      "首次公开及正式版本",
+      "跨架构独立构建与启动、夜间镜像对应",
+      "与其他内核的精确代码继承"
+    ],
+    "sources": [
+      {
+        "title": "作者公开资料",
+        "url": "https://github.com/Jimx-",
+        "id": "ly1",
+        "checked_at": "2026-12-21"
+      },
+      {
+        "title": "README.org",
+        "url": "https://github.com/Jimx-/lyos/blob/88504b6e07fe79e957bbfde26e541420ca9e3b5b/README.org",
+        "id": "ly2",
+        "checked_at": "2026-12-21"
+      },
+      {
+        "title": "kernel/main.c#L48-L117",
+        "url": "https://github.com/Jimx-/lyos/blob/88504b6e07fe79e957bbfde26e541420ca9e3b5b/kernel/main.c#L48-L117",
+        "id": "ly3",
+        "checked_at": "2026-12-21"
+      },
+      {
+        "title": "kernel/sched.c#L29-L65",
+        "url": "https://github.com/Jimx-/lyos/blob/88504b6e07fe79e957bbfde26e541420ca9e3b5b/kernel/sched.c#L29-L65",
+        "id": "ly4",
+        "checked_at": "2026-12-21"
+      },
+      {
+        "title": "kernel/proc.c#L243-L260",
+        "url": "https://github.com/Jimx-/lyos/blob/88504b6e07fe79e957bbfde26e541420ca9e3b5b/kernel/proc.c#L243-L260",
+        "id": "ly5",
+        "checked_at": "2026-12-21"
+      },
+      {
+        "title": "servers/Makefile#L1-L10",
+        "url": "https://github.com/Jimx-/lyos/blob/88504b6e07fe79e957bbfde26e541420ca9e3b5b/servers/Makefile#L1-L10",
+        "id": "ly6",
+        "checked_at": "2026-12-21"
+      },
+      {
+        "title": "COPYING",
+        "url": "https://github.com/Jimx-/lyos/blob/88504b6e07fe79e957bbfde26e541420ca9e3b5b/COPYING",
+        "id": "ly7",
+        "checked_at": "2026-12-21"
+      },
+      {
+        "title": "TextOS 条目",
+        "url": "https://中文编程语言.yuyan-lang.org/内核/textos.html",
+        "id": "ly8",
+        "checked_at": "2026-12-21"
+      }
+    ]
   }
 ]
