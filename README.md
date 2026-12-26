@@ -8,6 +8,10 @@
 
 启用方法：在仓库「设置 → Pages」选择从 `main` 分支根目录发布。Cloudflare DNS 添加名称为 `xn--fiq228cgqosxegyprwc`、目标为 `yuyan-lang.github.io` 的 CNAME 记录，建议初期设为仅 DNS。域名已写入根目录 `CNAME` 文件。
 
+## 语言目录维护
+
+首页的语言列表直接写入 `index.html`，浏览器无需下载完整 JSON 即可展示。`site.js` 负责在已有条目中按名称筛选。修改 `data/languages.json` 后，运行 `node scripts/sync-language-index.mjs` 同步首页；使用 `node scripts/sync-language-index.mjs --check` 核对同步状态。语言详情页继续保存在 `languages/`。
+
 ## 贡献
 
 请通过 GitHub Issues 提供语言名称、中文代码示例、原始来源和发布日期。资料尚未核实的条目会明确标注。
